@@ -1,0 +1,9 @@
+{
+  "name": "DocCalendar",
+  "type": "snippet",
+  "name_in_evo": "DocCalendar",
+  "category": "Resources",
+  "description": "DocCalendar is a simple and versatile Calendar snippet for displaying events calendar based on DocLister.",
+  "author": "Nicola1971",
+  "image": "assets/snippet/DocCalendar/thumb.webp"
+}
